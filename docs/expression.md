@@ -14,7 +14,7 @@
 
 ## 先试一下银发角色
 
-按 <kbd>A</kbd> 看困倦，点「眨眼测试」看上眼睑慢慢落下。换成 <kbd>S</kbd> 无奈，点「说话测试」看嘴角怎么回到原位。按 <kbd>9</kbd> 回到微笑。点「查看全图」可以观察手、衣服与头发是否固定。「自动演示」会依次切换十种表情。
+点「左眼」「右眼」「嘴巴」分别控制开合。深色表示打开，浅色表示关闭，左右按角色自身区分。用左上角菜单切换微笑、困倦和无奈，切回来时会保留各自的开关状态。点击立绘可切换特写和全图，按 <kbd>9</kbd> 复位。
 
 首页三张特写分别打开[微笑眨眼](https://xiaobuhua.github.io/Animation-Movie-Test-Skills/#1-blink)、[困倦慢眨](https://xiaobuhua.github.io/Animation-Movie-Test-Skills/#A-blink)和[无奈说话](https://xiaobuhua.github.io/Animation-Movie-Test-Skills/#S-talk)。本页上方是录屏，点图直接进入 [GitHub Pages 交互版](https://xiaobuhua.github.io/Animation-Movie-Test-Skills/#1-auto)。也可以在 GitHub 的离线 HTML 页面选择 **Download raw file**，再用浏览器打开下载的文件。两种方式都无需安装 Live2D 或开启摄像头。
 
@@ -50,9 +50,9 @@
 | --- | --- |
 | 原画和静态层 | 4096 × 4096 画布，原尺寸 1024 × 1024 脸部窗口。19 个像素层，10 个图层复合 |
 | 面部绑定 | 15 个网格。复用闭眼与说话笔触，睫尾随眼睑移动。困倦静息嘴型采用候选 A 轻合 |
-| 网页 | 使用原工程采样的图像和过渡播放无声动作。快捷键 1–8、A、S，9 复位。HTML 内嵌素材，可断网打开 |
+| 网页 | 使用原工程采样的图像和过渡播放无声动作。左上角菜单可播放眨眼、说话和自动演示。A 和 S 切换困倦与无奈，9 复位。HTML 内嵌素材，可断网打开 |
 | 首页特写 | 三张 460 × 514 的角色特写，取自同一播放器，分别演示微笑眨眼、困倦慢眨和无奈说话。每张循环 8.1 秒，开启减少动态效果时首页显示静帧 |
-| 完整录屏 | 展开首页下方的录屏即可观看。1036 × 688，约 22.8 秒循环，包含十种表情、眨眼和开口 |
+| 完整录屏 | 展开首页下方的录屏即可观看。862 × 776，约 21.9 秒循环，包含三处独立开合、切换情绪、眨眼和说话 |
 | 范围 | 该案例保留原工程的手工校准。展示不代表新技能已在陌生环境或 VTube Studio 真人面捕下通过测试。公开文件不包含原始 PSD、模型、SDK 或权重 |
 
 [环境与命令](../skills/expression/README.md) · [准备脸部素材](../skills/expression/references/artwork.md) · [面部绑定](../skills/expression/references/live2d.md) · [验收清单](../skills/expression/references/acceptance.md)
